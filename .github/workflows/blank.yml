@@ -1,0 +1,9 @@
+name: firstflow
+on: workflow_dispatch
+jobs:
+  first-job:
+   runs-on: ubuntu-22.04
+   steps:
+    - name: first-step
+      run: echo "Hello world"
+  
